@@ -15,6 +15,7 @@ Drive folder (videos and large files): <link>
 Icarus Verilog 13.0 and GTKWave 3.3.128 (MSYS2 UCRT64), LTspice 26.1.1,
 Arduino IDE 2.3.10, SimulIDE 1.1.0-SR2, VS Code.
 Drive Link for Video of Task 4 -> https://drive.google.com/file/d/1X_lHaGWZsWpICelrbmRWrpiBxh7oOskY/view?usp=drive_link
+Drive link: https://drive.google.com/drive/folders/12TIbbeY9F3aKnlUaZIjwAXUP-hJKwWmO?usp=drive_link
 
 
 
